@@ -36,6 +36,9 @@ public class ComentarioEntity {
     @Column(name ="CONTENIDO")
     String contenido;
 
+    @Column(name = "PUBLICACION_FK", insertable = false, updatable = false)
+    Long publicacionID;
+
     @ManyToOne
     @JoinColumn(name ="PUBLICACION_FK", nullable = false)
     PublicacionEntity publicacion;

@@ -28,9 +28,12 @@ public class PublicacionEntity {
     @Column(name ="ID_PUBLICACION")
     Long id;
 
-    @Column(name ="USERNAME")
-    String username;
+    @Column(name ="USUARIO_FK")
+    Long usuarioID;
 
     @Column(name ="CONTENIDO")
     String contenido;
+
+    @Column (name = "CATEGORIA")
+    String categoria;
 }

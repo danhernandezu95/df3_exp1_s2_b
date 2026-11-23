@@ -11,4 +11,5 @@ public interface ComentarioService {
     ComentarioResponse createComentario(ComentarioRequest nuevo);
     ComentarioResponse updateComentario(ComentarioRequest nuevo);
     boolean deleteComentario(Long comentarioId);
+    List<ComentarioResponse> getAllComentarioByPublicacionID(Long publicacionID);
 }

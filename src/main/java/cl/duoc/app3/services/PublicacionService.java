@@ -11,4 +11,6 @@ public interface PublicacionService {
     PublicacionResponse createPublicacion(PublicacionRequest nuevo);
     PublicacionResponse updatePublicacion(PublicacionRequest nuevo);
     boolean deletePublicacion(Long publicacionId);
+    List<PublicacionResponse> getAllPublicacionByUsuarioID(Long usuarioID);
+    List<PublicacionResponse> getAllPublicacionByCategoria(String categoria);
 }

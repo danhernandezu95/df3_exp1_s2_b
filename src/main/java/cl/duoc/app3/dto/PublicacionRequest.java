@@ -1,5 +1,7 @@
 package cl.duoc.app3.dto;
 
+import com.fasterxml.jackson.annotation.JsonProperty;
+
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.PositiveOrZero;
 import lombok.AllArgsConstructor;
@@ -16,9 +18,12 @@ public class PublicacionRequest {
     @PositiveOrZero (message = "debe ingresar publicacion id")
     Long id;
 
-    @NotBlank (message = "debe ingresar nombre de usuario")
-    String username;
+    @PositiveOrZero (message = "debe ingresar usuario id")
+    Long usuarioID;
 
     @NotBlank (message = "debe ingresar contenido de publicacion")
     String contenido;
+
+    @NotBlank (message = "debe ingresar categoria de publicacion")
+    String categoria;
 }

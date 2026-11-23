@@ -11,6 +11,7 @@ import lombok.NoArgsConstructor;
 @Builder
 public class PublicacionResponse {
     Long id;
-    String username;
+    Long usuarioID;
     String contenido;
+    String categoria;
 }
